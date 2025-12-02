@@ -52,6 +52,8 @@
     <Compile Include="Inventario\OtenerListaDeRepuestos\ObtenerListaDeRepuestosLN.cs" />
     <Compile Include="Inventario\RegistrarRepuesto\RegistrarRepuestoLN.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Usuario\ListarUsuario\ListarUsuarioLN.cs" />
+    <Compile Include="Usuario\RegistrarUsuario\RegistrarUsuarioLN.cs" />
   </ItemGroup>
   <ItemGroup>
     <ProjectReference Include="..\MiPrimeraSolucion.AccesoADatos\MiPrimeraSolucion.AccesoADatos.csproj">

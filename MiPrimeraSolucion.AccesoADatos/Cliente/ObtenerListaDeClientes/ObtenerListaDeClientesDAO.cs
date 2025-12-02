@@ -33,7 +33,6 @@ namespace MiPrimeraSolucion.AccesoADatos.Cliente.ObtenerListaDeClientes
                                                     Estado = cliente.Estado
                                                 }).ToList();
 
-
             return listaDeClientes;
         }
 

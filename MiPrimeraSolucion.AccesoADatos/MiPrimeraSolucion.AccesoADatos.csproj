@@ -43,6 +43,7 @@
     <Reference Include="System" />
     <Reference Include="System.ComponentModel.DataAnnotations" />
     <Reference Include="System.Core" />
+    <Reference Include="System.Data.Linq" />
     <Reference Include="System.Xml.Linq" />
     <Reference Include="System.Data.DataSetExtensions" />
     <Reference Include="Microsoft.CSharp" />
@@ -58,12 +59,15 @@
     <Compile Include="Contexto.cs" />
     <Compile Include="Entidades\ClienteDAO.cs" />
     <Compile Include="Entidades\InventarioDAO.cs" />
+    <Compile Include="Entidades\UsuarioDA.cs" />
     <Compile Include="Inventario\EditarRepuesto\EditarRepuestaDAO.cs" />
     <Compile Include="Inventario\EliminarRepuesto\EliminarRepuestoDAO.cs" />
     <Compile Include="Inventario\ObtenerListaDeRepuestos\ObtenerListaDeRepuestosDAO.cs" />
     <Compile Include="Inventario\ObtenerRepuestoPorId\ObtenerRepuestoPorIdDAO.cs" />
     <Compile Include="Inventario\RegistrarRepuesto\RegistrarRepuestoDAO.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Usuario\ListarUsuario\ListarUsuarioDA.cs" />
+    <Compile Include="Usuario\RegistrarUsuario\RegistrarUsuarioDA.cs" />
   </ItemGroup>
   <ItemGroup>
     <None Include="App.config" />

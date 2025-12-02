@@ -17,6 +17,7 @@ namespace MiPrimeraSolucion.AccesoADatos
 
         public DbSet<InventarioDAO> Inventarios { get; set; }
         public DbSet<ClienteDAO> Clientes { get; set; }
-        
+        public DbSet<UsuarioDA> Usuarios { get; set; }
+
     }
 }

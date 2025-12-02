@@ -84,8 +84,9 @@ namespace MiPrimeraSolucionIIIQ.UI.Controllers
 
                 return RedirectToAction("listarInventario");
             }
-            catch
+            catch (Exception e)
             {
+                ViewBag.mensaje = e;
                 return View();
             }
         }
