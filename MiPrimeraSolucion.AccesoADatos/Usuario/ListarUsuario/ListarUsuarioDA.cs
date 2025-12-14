@@ -26,7 +26,7 @@ namespace MiPrimeraSolucion.AccesoADatos.Usuario.ListarUsuario
                                                     Nombre = usuario.Nombre,
                                                     Apellido1 = usuario.Apellido1,
                                                     Apellido2 = usuario.Apellido2,
-                                                    Email = usuario.Email,
+                                                    Email = usuario.Email
                                                 }).ToList();
 
             return listaDeUsuarios;
